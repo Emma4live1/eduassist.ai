@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="reg.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Registration Form -->
+     <div id="auth-modal" class="auth-modal">
+  <div class="auth-container">
+    <div id="register-form" class="auth-form" >
+      <h2> Sign Up</h2>
+      <div id="register-error" class="error-message"></div>
+      <!-- <input type="text" id="register-student-id" placeholder="Student ID (e.g., S12345)" required> -->
+      <input type="text" id="register-name" placeholder="Full Name" required>
+      <input type="email" id="register-email" placeholder="Email" required>
+      <input type="password" id="register-password" placeholder="Password (min 6 chars)" required minlength="6">
+      <button onclick="register()"> <a href="/login.html">Create Account</a></button>
+      <p class="toggle-form">Already have an account? <a href="/login.html" onclick="showLogin()">Login here</a></p>
+    </div>
+  </div>
+</div>
+
+<!-- Chat Container (your existing chat UI) -->
+<div id="chat-container" style="display:none;">
+  <!-- Your existing chat messages container -->
+  <div id="chat-messages"></div>
+  <!-- Your existing input area -->
+  <div class="input-area">
+    <input type="text" id="user-input" placeholder="Ask about tutoring, library, deadlines...">
+    <button id="send-btn">Send</button>
+  </div>
+  <div id="typing-indicator" style="display:none;">...</div>
+</div>
+</body>
+</html>
+<!-- style="display:none;" -->

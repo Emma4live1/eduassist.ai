@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduAssist - Student Support Chatbot</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        
+        <header>
+            <div class="right"><button><a href="/reg.html">Login</a>
+
+            </button>
+</div>
+            <h1>EduAssist AI</h1>
+            <p>Your 24/7 student support companion for academic guidance, campus resources, and wellbeing</p>
+        </header>
+
+        <div class="chat-container">
+            <!-- Resources Panel -->
+            <div class="resources-panel">
+                <div class="panel-header">
+                    <i class="fas fa-book-open"></i>
+                    <h2>Quick Resources</h2>
+                </div>
+                <div class="resources-grid">
+                    <div class="resource-card" onclick="sendQuickMessage('How do I access tutoring services?')">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Tutoring</h3>
+                    </div>
+                    <div class="resource-card" onclick="sendQuickMessage('What mental health resources are available?')">
+                        <i class="fas fa-heart"></i>
+                        <h3>Mental Health</h3>
+                    </div>
+                    <div class="resource-card" onclick="sendQuickMessage('How do I register for classes?')">
+                        <i class="fas fa-calendar-check"></i>
+                        
+                        <h3>Registration</h3>
+                    </div>
+                    <div class="resource-card" onclick="sendQuickMessage('Where can I find financial aid information?')">
+                        <i class="fas fa-hand-holding-usd"></i>
+                        <h3>Financial Aid</h3>
+                    </div>
+                    <div class="resource-card" onclick="sendQuickMessage('What are the library hours?')">
+                        <i class="fas fa-book"></i>
+                        <h3>Library</h3>
+                    </div>
+                    <div class="resource-card" onclick="sendQuickMessage('How do I contact my academic advisor?')">
+                        <i class="fas fa-user-tie"></i>
+                        <h3>Advising</h3>
+                    </div>
+                </div>
+            </div>
+
+<!-- Chat Interface -->
+            <div class="chat-interface">
+                <div class="chat-header">
+                    <i class="fas fa-robot"></i>
+                    <h2>EduAssist AI</h2>
+                </div>
+                
+                <div class="chat-messages" id="chat-messages">
+                    <div class="message bot-message">
+                        Hello! I'm EduAssist, your student support AI. How can I help you today? You can ask about:
+                        <ul style="margin-top: 10px; padding-left: 20px;">
+                            <li>Academic resources and tutoring</li>
+                            <li>Campus services and facilities</li>
+                            <li>Registration and deadlines</li>
+                            <li>Mental health and wellbeing</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="suggestions">
+                    <button class="suggestion-btn" onclick="sendQuickMessage('How do I access tutoring services?')">Tutoring</button>
+                    <button class="suggestion-btn" onclick="sendQuickMessage('What are the library hours?')">Library Hours</button>
+                    <button class="suggestion-btn" onclick="sendQuickMessage('How do I register for classes?')"> Registration</button>
+                    <button class="suggestion-btn" onclick="sendQuickMessage('What mental health resources are available?')">Mental Health</button>
+                </div>
+                
+                <div class="typing-indicator" id="typing-indicator">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="chat-input">
+    <label for="file-upload" class="file-upload-btn" title="Upload files (images, PDFs, docs)">
+        <i class="fas fa-paperclip"></i>
+        <input type="file" id="file-upload" accept="image/*,.pdf,.doc,.docx,.txt" style="display: none;">
+    </label>
+    <input type="text" id="user-input" placeholder="Type your question here..." autocomplete="off">
+    <button id="send-btn"><i class="fas fa-paper-plane"></i></button>
+</div>
+                
+            </div>
+        </div>
+
+        <footer>
+            <p>EduAssist AI • Always here to support your academic journey • Responses are AI-generated and for informational purposes only</p>
+        </footer>
+    </div>
+<script src="script.js"></script>
+    
+</body>
+</html>

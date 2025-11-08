@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="reg.css">
+</head>
+<body>
+      <!-- Login/Registration Modal -->
+<div id="auth-modal" class="auth-modal">
+  <div class="auth-container">
+    <!-- Login Form -->
+    <div id="login-form" class="auth-form">
+      <h2>Login</h2>
+      <div id="login-error" class="error-message"></div>
+      <input type="email" id="login-email" placeholder="Email" required>
+      <input type="password" id="login-password" placeholder="Password" required>
+      <button onclick="login()"><a href="/index.html">Login</a></button>
+      <p class="toggle-form">Don't have an account? <a href="/reg.html" onclick="showRegister()">Sign up</a></p>
+    </div>
+</body>
+</html>
